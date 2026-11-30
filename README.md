@@ -30,7 +30,7 @@
 
 ## About
 
-I'm a CS undergraduate at University of Jammu building CLI tools and Kubernetes operators in Go and Python. I contribute to CNCF projects (Meshery, KubeArmor, konflux-ci) and recently started contributing to the Outreachy website.
+I'm a CS undergraduate at University of Jammu building CLI tools and Kubernetes operators in Go and Python. I contribute to a few open-source projects on the side.
 
 **Current focus:** Kubernetes observability, developer tooling, and container security.
 
@@ -94,12 +94,7 @@ Project-aware terminal task manager in one JSON file. Filters by project/status/
 
 ---
 
-## Open Source Contributions
-
-I contribute to cloud-native projects in the CNCF ecosystem and the Outreachy website.
-
-| Project | Area | My PRs |
-| :--- | :--- | :--- |
+ | :--- | :--- |
 | [KubeArmor](https://github.com/kubearmor/KubeArmor) | Runtime security (LSM-BPF / AppArmor) | [view](https://github.com/kubearmor/KubeArmor/pulls?q=is%3Apr+author%3AAnkitavasudev) |
 | [Meshery](https://github.com/meshery/meshery) | Cloud native manager | [view](https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AAnkitavasudev) |
 | [konflux-ci](https://github.com/konflux-ci/konflux-ci) | Trusted builds / software factory | [view](https://github.com/konflux-ci/konflux-ci/pulls?q=is%3Apr+author%3AAnkitavasudev) |
