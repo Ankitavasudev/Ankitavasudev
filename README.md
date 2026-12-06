@@ -94,7 +94,14 @@ Project-aware terminal task manager in one JSON file. Filters by project/status/
 
 ---
 
- | :--- | :--- |
+## Open Source Contributions
+
+Merged and open PRs into projects I use and learn from:
+
+| Project | What it does | My PRs |
+| :--- | :--- | :--- |
+| [OpenTelemetry-Go](https://github.com/open-telemetry/opentelemetry-go) | Observability SDK for Go | [merged](https://github.com/open-telemetry/opentelemetry-go/pull/9677) |
+| [Grafana InfluxDB](https://github.com/grafana/grafana-influxdb-datasource) | InfluxDB datasource plugin | [merged](https://github.com/grafana/grafana-influxdb-datasource/pull/162) |
 | [KubeArmor](https://github.com/kubearmor/KubeArmor) | Runtime security (LSM-BPF / AppArmor) | [view](https://github.com/kubearmor/KubeArmor/pulls?q=is%3Apr+author%3AAnkitavasudev) |
 | [Meshery](https://github.com/meshery/meshery) | Cloud native manager | [view](https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AAnkitavasudev) |
 | [konflux-ci](https://github.com/konflux-ci/konflux-ci) | Trusted builds / software factory | [view](https://github.com/konflux-ci/konflux-ci/pulls?q=is%3Apr+author%3AAnkitavasudev) |
