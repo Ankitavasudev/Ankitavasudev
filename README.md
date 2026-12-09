@@ -3,26 +3,9 @@
 </div>
 
 <div align="center">
-
-<p align="center">
-  <img src="https://github-readme-cards.vercel.app/api/pin/?username=Ankitavasudev&repo=k8s-health-monitor&theme=tokyonight&hide_border=true" width="49%" alt="k8s-health-monitor"/>
-  <img src="https://github-readme-cards.vercel.app/api/pin/?username=Ankitavasudev&repo=podsize&theme=tokyonight&hide_border=true" width="49%" alt="podsize"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-cards.vercel.app/api/pin/?username=Ankitavasudev&repo=errtop&theme=tokyonight&hide_border=true" width="49%" alt="errtop"/>
-  <img src="https://github-readme-cards.vercel.app/api/pin/?username=Ankitavasudev&repo=container-lint&theme=tokyonight&hide_border=true" width="49%" alt="container-lint"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-cards.vercel.app/api/pin/?username=Ankitavasudev&repo=godo&theme=tokyonight&hide_border=true" width="49%" alt="godo"/>
-  <img src="https://github-readme-cards.vercel.app/api/pin/?username=Ankitavasudev&repo=quota-guard&theme=tokyonight&hide_border=true" width="49%" alt="quota-guard"/>
-</p>
-
-</div>
-
-<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1200&color=4A90D9&center=true&vCenter=true&width=760&lines=Ankita+Salaria;Go+%26+Python+%C2%B7+Kubernetes+Tooling;Open+Source+%C2%B7+Developer+Tooling" alt="Ankita Salaria"/>
 
-<sub>CS undergraduate · India · building Kubernetes tooling in Go & Python</sub>
+<sub>CS undergraduate · India · building Kubernetes tooling in Go &amp; Python</sub>
 
 </div>
 
@@ -30,11 +13,52 @@
 
 ## About
 
-I'm a CS undergraduate at University of Jammu building CLI tools and Kubernetes operators in Go and Python. I contribute to a few open-source projects on the side.
+I'm a CS undergraduate at the University of Jammu. I build Kubernetes controllers
+in Go and linting / observability tooling in Python. The common thread is making
+cluster behaviour visible *before* it turns into an incident or a surprise bill.
 
-**Current focus:** Kubernetes observability, developer tooling, and container security.
+**Currently:** contributing to software supply chain projects — [`konflux-ci`](https://github.com/konflux-ci/konflux-ci)
+(SLSA, Sigstore, SBOM; 3 merged PRs) and OpenSSF BOMHort (SBOM enrichment) — plus
+Meshery's server and `mesheryctl`.
 
-**Open to:** Internships in platform engineering / developer tooling, open source collaborations.
+**Open to:** paid open-source mentorship (LFX / GSoC 2027) and platform-engineering
+internships.
+
+---
+
+## Selected work
+
+Everything below ships tagged releases, a CI matrix, and tests. These are not
+tutorial clones: each one started from a gap I hit while using the thing.
+
+| Project | What it does | Signals |
+| :--- | :--- | :--- |
+| **[quota-guard](https://github.com/Ankitavasudev/quota-guard)** | Kubernetes operator for per-namespace CPU/memory request budgets. One `ResourceBudget` CRD, reconciled against pod requests, writes status conditions + events and exports Prometheus gauges. | Go · controller-runtime · CRD · envtest · Prometheus · Helm · GoReleaser |
+| **[container-lint](https://github.com/Ankitavasudev/container-lint)** | Lints Dockerfiles and compose files **without a Docker daemon**: 11 hadolint-style rules plus compose checks, JSON/SARIF output, CI-safe exit codes, composite GitHub Action, pre-commit hook. | Python · PyYAML · SARIF · GitHub Action · wheel + sdist releases |
+| **[errtop](https://github.com/Ankitavasudev/errtop)** | Ranks container log errors by frequency and buckets them per minute. Reads a file, stdin, or `kubectl logs`, and writes a self-contained HTML report for incident tickets. | Go · Cobra · `kubectl` · HTML report |
+| **[k8s-health-monitor](https://github.com/Ankitavasudev/k8s-health-monitor)** | Terminal and browser cluster health dashboard: node capacity, pod/deployment health, security findings, resource accounting. Reports `UNKNOWN` instead of `HEALTHY` when it cannot reach the cluster. | Python · Rich · `kubectl` · Prometheus endpoint |
+
+Also in the toolbox: [podsize](https://github.com/Ankitavasudev/podsize) (request
+sizing verdicts), [drydock](https://github.com/Ankitavasudev/drydock) (simulate
+scheduler placement from a capture), [jobpulse](https://github.com/Ankitavasudev/jobpulse)
+(Jobs/CronJobs status), [gpuscope](https://github.com/Ankitavasudev/gpuscope)
+(GPU allocation), [godo](https://github.com/Ankitavasudev/godo) (terminal task
+manager).
+
+---
+
+## Open source contributions
+
+Merged work in projects I use:
+
+| Project | What it does | My PRs |
+| :--- | :--- | :--- |
+| [konflux-ci](https://github.com/konflux-ci/konflux-ci) | Trusted builds / software factory (Tekton, SLSA, Sigstore) | [#9959](https://github.com/konflux-ci/konflux-ci/pull/9959) trusted-ca namespace fix · [#9960](https://github.com/konflux-ci/konflux-ci/pull/9960) duplicate SA/RoleBinding removed · [#10091](https://github.com/konflux-ci/konflux-ci/pull/10091) controller lifecycle docs |
+| [OpenTelemetry-Go](https://github.com/open-telemetry/opentelemetry-go) | Observability SDK for Go | [#9724](https://github.com/open-telemetry/opentelemetry-go/pull/9724) · [#9725](https://github.com/open-telemetry/opentelemetry-go/pull/9725) — merged |
+| [Meshery](https://github.com/meshery/meshery) | Cloud native manager | [#22777](https://github.com/meshery/meshery/pull/22777) · [#22893](https://github.com/meshery/meshery/pull/22893) — merged |
+| [Grafana InfluxDB datasource](https://github.com/grafana/grafana-influxdb-datasource) | InfluxDB datasource plugin | [#162](https://github.com/grafana/grafana-influxdb-datasource/pull/162) — merged |
+| [KubeArmor](https://github.com/kubearmor/KubeArmor) | Runtime security (LSM/eBPF, AppArmor) | [PRs](https://github.com/kubearmor/KubeArmor/pulls?q=is%3Apr+author%3AAnkitavasudev) |
+| [gofr](https://github.com/gofr-dev/gofr) | Go microservice framework | [#4701](https://github.com/gofr-dev/gofr/pull/4701) — in review |
 
 ---
 
@@ -49,63 +73,9 @@ I'm a CS undergraduate at University of Jammu building CLI tools and Kubernetes 
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Go, Python, JavaScript, TypeScript, C++, Bash |
-| **Frameworks** | FastAPI, React, Three.js, Cobra, Rich, pytest |
+| **Frameworks** | controller-runtime, Cobra, FastAPI, React, Three.js, Rich, pytest |
 | **Platform** | Kubernetes, Docker, Linux, Prometheus, GitHub Actions |
-| **Practices** | CI/CD, unit testing, code review, open source contribution |
-
----
-
-## Projects
-
-### quota-guard
-Kubernetes operator for per-namespace CPU/memory request budgets. `ResourceBudget` CRD reconciled against pod requests, writes status conditions + events, exposes Prometheus metrics. Distroless image, RBAC, CI with race detector.
-- **Stack:** Go · controller-runtime · CRD · Prometheus
-- **Repo:** [Ankitavasudev/quota-guard](https://github.com/Ankitavasudev/quota-guard)
-
-### k8s-health-monitor
-Terminal + browser cluster health dashboard. Node capacity, pod/deployment health, security findings, resource accounting, namespace diffing. Reports `UNKNOWN` instead of `HEALTHY` when it can't reach the cluster.
-- **Stack:** Python · kubectl · Rich · pytest
-- **Repo:** [Ankitavasudev/k8s-health-monitor](https://github.com/Ankitavasudev/k8s-health-monitor)
-- **Demo:** [Live](https://ankitavasudev.github.io/k8s-health-monitor/)
-
-### container-lint
-Lints Dockerfiles and compose files without a Docker daemon. 14 hadolint-style rules, JSON/SARIF output, CI-safe exit codes.
-- **Stack:** Python · PyYAML · pytest
-- **Repo:** [Ankitavasudev/container-lint](https://github.com/Ankitavasudev/container-lint)
-- **Demo:** [Live](https://ankitavasudev.github.io/container-lint/)
-
-### podsize
-Reads `kubectl get pods -o json` and gives each pod a verdict: `fix` / `set` / `tighten` / `investigate` / `watch` / `keep`. Refuses to invent numbers it can't measure.
-- **Stack:** Go · Cobra · kubectl
-- **Repo:** [Ankitavasudev/podsize](https://github.com/Ankitavasudev/podsize)
-- **Demo:** [Live](https://ankitavasudev.github.io/podsize/)
-
-### errtop
-Ranks container log errors by frequency, buckets by minute. Reads from file, stdin, or `kubectl logs`. Text, JSON, stable CSV.
-- **Stack:** Go · Cobra · kubectl
-- **Repo:** [Ankitavasudev/errtop](https://github.com/Ankitavasudev/errtop)
-- **Demo:** [Live](https://ankitavasudev.github.io/errtop/)
-
-### godo
-Project-aware terminal task manager in one JSON file. Filters by project/status/priority/tag, due dates, stats, CSV import/export.
-- **Stack:** Go · Cobra · encoding/csv
-- **Repo:** [Ankitavasudev/godo](https://github.com/Ankitavasudev/godo)
-- **Demo:** [Live](https://ankitavasudev.github.io/godo/)
-
----
-
-## Open Source Contributions
-
-Merged and open PRs into projects I use and learn from:
-
-| Project | What it does | My PRs |
-| :--- | :--- | :--- |
-| [OpenTelemetry-Go](https://github.com/open-telemetry/opentelemetry-go) | Observability SDK for Go | [merged](https://github.com/open-telemetry/opentelemetry-go/pull/9677) |
-| [Grafana InfluxDB](https://github.com/grafana/grafana-influxdb-datasource) | InfluxDB datasource plugin | [merged](https://github.com/grafana/grafana-influxdb-datasource/pull/162) |
-| [KubeArmor](https://github.com/kubearmor/KubeArmor) | Runtime security (LSM-BPF / AppArmor) | [view](https://github.com/kubearmor/KubeArmor/pulls?q=is%3Apr+author%3AAnkitavasudev) |
-| [Meshery](https://github.com/meshery/meshery) | Cloud native manager | [view](https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AAnkitavasudev) |
-| [konflux-ci](https://github.com/konflux-ci/konflux-ci) | Trusted builds / software factory | [view](https://github.com/konflux-ci/konflux-ci/pulls?q=is%3Apr+author%3AAnkitavasudev) |
-| [Outreachy Website](https://github.com/outreachy/website) | Django web app (favicon, export filenames, link fixes) | [view](https://github.com/outreachy/website/pulls?q=is%3Apr+author%3AAnkitavasudev) |
+| **Practices** | CI/CD, unit + envtest integration testing, code review, open source contribution |
 
 ---
 
@@ -139,13 +109,13 @@ Coursework alongside hands-on work in Kubernetes, distributed systems and develo
 
 <div align="center">
 
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ankitavasudev&theme=tokyonight&v=20261107" alt="profile summary"/>
+<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ankitavasudev&theme=tokyonight&v=20261209" alt="profile summary"/>
 
 <br>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ankitavasudev&theme=tokyonight&v=20261107" alt="stats"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ankitavasudev&theme=tokyonight&v=20261209" alt="stats"/>
 
-<img width="48%" src="https://streak-stats.demolab.com?user=Ankitavasudev&theme=tokyonight&hide_border=true&v=20261107" alt="streak"/>
+<img width="48%" src="https://streak-stats.demolab.com?user=Ankitavasudev&theme=tokyonight&hide_border=true&v=20261209" alt="streak"/>
 
 </div>
 
