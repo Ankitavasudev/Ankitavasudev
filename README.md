@@ -73,7 +73,7 @@ Every line below points at code you can open in this account, not a logo wall.
 | Skill | Where it actually is |
 | :--- | :--- |
 | **Go** | A controller-runtime operator ([quota-guard](https://github.com/Ankitavasudev/quota-guard)) and six CLIs: [errtop](https://github.com/Ankitavasudev/errtop), [podsize](https://github.com/Ankitavasudev/podsize), [drydock](https://github.com/Ankitavasudev/drydock), [jobpulse](https://github.com/Ankitavasudev/jobpulse), [gpuscope](https://github.com/Ankitavasudev/gpuscope), [godo](https://github.com/Ankitavasudev/godo), plus [fiber-api-starter](https://github.com/Ankitavasudev/fiber-api-starter) |
-| **Python** | [container-lint](https://github.com/Ankitavasudev/container-lint) (11 rules, wheel + sdist + Docker), [k8s-health-monitor](https://github.com/Ankitavasudev/k8s-health-monitor), [festicam](https://github.com/Ankitavasudev/festicam), [airjam](https://github.com/Ankitavasudev/airjam), [airmath](https://github.com/Ankitavasudev/airmath) |
+| **Python** | [container-lint](https://github.com/Ankitavasudev/container-lint) (11 rules, wheel + sdist + Docker), [k8s-health-monitor](https://github.com/Ankitavasudev/k8s-health-monitor), [airmath](https://github.com/Ankitavasudev/airmath), [airjam](https://github.com/Ankitavasudev/airjam) |
 | **JavaScript** | [NexusBoard](https://github.com/Ankitavasudev/NexusBoard) canvas whiteboard, [SolarSystem](https://github.com/Ankitavasudev/SolarSystem) Three.js orrery, [VoxNote](https://github.com/Ankitavasudev/VoxNote), [DevPulse](https://github.com/Ankitavasudev/DevPulse) |
 | **Kubernetes** | quota-guard: CRD, status subresource, reconcile loop, and an envtest suite that runs against a real kube-apiserver; k8s-health-monitor and drydock work off live clusters and captured snapshots |
 | **Docker** | container-lint's own image is built and linted in CI; quota-guard ships a multi-stage image and a Helm chart |
@@ -83,7 +83,7 @@ Every line below points at code you can open in this account, not a logo wall.
 | **React** | CodeLens-AI and emotion-sense frontends |
 | **Three.js / WebGL** | SolarSystem: real planet textures, Kepler-correct orbits, orbit controls |
 | **Canvas 2D** | NexusBoard: curve smoothing, geometry hit-testing, PNG and JSON export |
-| **MediaPipe / OpenCV** | festicam, airjam and airmath hand tracking |
+| **MediaPipe / OpenCV** | airmath (hand tracking + MNIST recognition) and airjam (pinch-gesture drum synth) hand tracking |
 | **Testing** | 61 pytest tests in k8s-health-monitor, 33 node tests in NexusBoard, Go unit plus envtest integration in quota-guard |
 
 ---
