@@ -47,6 +47,23 @@ manager).
 
 ---
 
+## Research
+
+**[airmath-study](https://github.com/Ankitavasudev/airmath-study)** — a
+reproducibility study of the digit recogniser behind
+[AirMath](https://github.com/Ankitavasudev/airmath). Six seeded distortion
+levels, a four-condition preprocessing ablation, four recognisers, and
+accuracy / ECE / risk-coverage measured on identical inputs. 95.8% clean on the
+full MNIST test split, 64.2% at the hardest distortion; deskew is the only
+preprocessing stage that helps accuracy, and at a 2% error budget the pipeline
+accepts 92.5% of clean input but 19.4% at L5. Every number in the report and the
+figures is generated from `results/summary.json`, so `make repro` rebuilds the
+whole artifact.
+[Report](https://github.com/Ankitavasudev/airmath-study/blob/main/report/report.md) ·
+[One-page summary](https://github.com/Ankitavasudev/airmath-study/blob/main/docs/SUMMARY.md)
+
+---
+
 ## Open source contributions
 
 Merged work in projects I use:
