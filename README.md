@@ -31,14 +31,21 @@ internships.
 Everything below ships tagged releases, a CI matrix, and tests. These are not
 tutorial clones: each one started from a gap I hit while using the thing.
 
+<p align="center">
+  <a href="https://github.com/Ankitavasudev/quota-guard"><img src="https://img.shields.io/badge/quota--guard-F472B6?style=for-the-badge" alt="quota-guard"/></a>
+  <a href="https://github.com/Ankitavasudev/container-lint"><img src="https://img.shields.io/badge/container--lint-F472B6?style=for-the-badge" alt="container-lint"/></a>
+  <a href="https://github.com/Ankitavasudev/errtop"><img src="https://img.shields.io/badge/errtop-F472B6?style=for-the-badge" alt="errtop"/></a>
+  <a href="https://github.com/Ankitavasudev/k8s-health-monitor"><img src="https://img.shields.io/badge/k8s--health--monitor-F472B6?style=for-the-badge" alt="k8s-health-monitor"/></a>
+</p>
+
 | Project | What it does | Signals |
 | :--- | :--- | :--- |
-| **[quota-guard](https://github.com/Ankitavasudev/quota-guard)** | Kubernetes operator for per-namespace CPU/memory request budgets. One `ResourceBudget` CRD, reconciled against pod requests, writes status conditions + events and exports Prometheus gauges. | Go · controller-runtime · CRD · envtest · Prometheus · Helm · GoReleaser |
-| **[container-lint](https://github.com/Ankitavasudev/container-lint)** | Lints Dockerfiles and compose files **without a Docker daemon**: 11 hadolint-style rules plus compose checks, JSON/SARIF output, CI-safe exit codes, composite GitHub Action, pre-commit hook. | Python · PyYAML · SARIF · GitHub Action · wheel + sdist releases |
-| **[errtop](https://github.com/Ankitavasudev/errtop)** | Ranks container log errors by frequency and buckets them per minute. Reads a file, stdin, or `kubectl logs`, and writes a self-contained HTML report for incident tickets. | Go · Cobra · `kubectl` · HTML report |
-| **[k8s-health-monitor](https://github.com/Ankitavasudev/k8s-health-monitor)** | Terminal and browser cluster health dashboard: node capacity, pod/deployment health, security findings, resource accounting. Reports `UNKNOWN` instead of `HEALTHY` when it cannot reach the cluster. | Python · Rich · `kubectl` · Prometheus endpoint |
+| 🩷 **[quota-guard](https://github.com/Ankitavasudev/quota-guard)** | Kubernetes operator for per-namespace CPU/memory request budgets. One `ResourceBudget` CRD, reconciled against pod requests, writes status conditions + events and exports Prometheus gauges. | Go · controller-runtime · CRD · envtest · Prometheus · Helm · GoReleaser |
+| 🩷 **[container-lint](https://github.com/Ankitavasudev/container-lint)** | Lints Dockerfiles and compose files **without a Docker daemon**: 11 hadolint-style rules plus compose checks, JSON/SARIF output, CI-safe exit codes, composite GitHub Action, pre-commit hook. | Python · PyYAML · SARIF · GitHub Action · wheel + sdist releases · [live demo](https://ankitavasudev.github.io/container-lint/) |
+| 🩷 **[errtop](https://github.com/Ankitavasudev/errtop)** | Ranks container log errors by frequency and buckets them per minute. Reads a file, stdin, or `kubectl logs`, and writes a self-contained HTML report for incident tickets. | Go · Cobra · `kubectl` · HTML report · [live demo](https://ankitavasudev.github.io/errtop) |
+| 🩷 **[k8s-health-monitor](https://github.com/Ankitavasudev/k8s-health-monitor)** | Terminal and browser cluster health dashboard: node capacity, pod/deployment health, security findings, resource accounting. Reports `UNKNOWN` instead of `HEALTHY` when it cannot reach the cluster. | Python · Rich · `kubectl` · Prometheus endpoint · [live demo](https://ankitavasudev.github.io/k8s-health-monitor/) |
 
-Also in the toolbox: [podsize](https://github.com/Ankitavasudev/podsize) (request
+🌸 Also in the toolbox: [podsize](https://github.com/Ankitavasudev/podsize) (request
 sizing verdicts), [drydock](https://github.com/Ankitavasudev/drydock) (simulate
 scheduler placement from a capture), [jobpulse](https://github.com/Ankitavasudev/jobpulse)
 (Jobs/CronJobs status), [gpuscope](https://github.com/Ankitavasudev/gpuscope)
@@ -81,10 +88,6 @@ Merged work in projects I use:
 ---
 
 ## Tech Stack
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ankitavasudev/Ankitavasudev/main/assets/tech-sticker.gif?v=1" width="110" alt="cute baby-pink laptop sticker"/>
-</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,python,js,kubernetes,docker,linux,githubactions,fastapi,react,threejs,prometheus" alt="skills"/>
