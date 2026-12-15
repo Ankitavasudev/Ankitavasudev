@@ -83,6 +83,10 @@ Merged work in projects I use:
 ## Tech Stack
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Ankitavasudev/Ankitavasudev/main/assets/tech-sticker.gif?v=1" width="110" alt="cute baby-pink laptop sticker"/>
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=go,python,js,kubernetes,docker,linux,githubactions,fastapi,react,threejs,prometheus" alt="skills"/>
 </p>
 
