@@ -123,7 +123,7 @@ Every line below points at code you can open in this account, not a logo wall.
 Coursework alongside hands-on work in Kubernetes, distributed systems and developer tooling.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Ankitavasudev/Ankitavasudev/main/assets/education-cap.gif?v=2" width="120" alt="animated 3D graduation cap"/>
+<img src="https://raw.githubusercontent.com/Ankitavasudev/Ankitavasudev/main/assets/coffee-cup.gif?v=1" width="120" alt="animated baby-pink coffee cup"/>
 </div>
 
 ---
