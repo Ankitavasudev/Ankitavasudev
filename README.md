@@ -18,7 +18,7 @@ in Go and linting / observability tooling in Python. The common thread is making
 cluster behaviour visible *before* it turns into an incident or a surprise bill.
 
 **Currently:** contributing to software supply chain projects — [`konflux-ci`](https://github.com/konflux-ci/konflux-ci)
-(SLSA, Sigstore, SBOM; 3 merged PRs) and OpenSSF BOMHort (SBOM enrichment) — plus
+(SLSA, Sigstore, SBOM; 4 merged PRs) and OpenSSF BOMHort (SBOM enrichment) — plus
 Meshery's server and `mesheryctl`.
 
 **Open to:** paid open-source mentorship (LFX / GSoC 2027) and platform-engineering
@@ -71,10 +71,10 @@ Merged work in projects I use:
 
 | Project | What it does | My PRs |
 | :--- | :--- | :--- |
-| [konflux-ci](https://github.com/konflux-ci/konflux-ci) | Trusted builds / software factory (Tekton, SLSA, Sigstore) | [#9959](https://github.com/konflux-ci/konflux-ci/pull/9959) trusted-ca namespace fix · [#9960](https://github.com/konflux-ci/konflux-ci/pull/9960) duplicate SA/RoleBinding removed · [#10091](https://github.com/konflux-ci/konflux-ci/pull/10091) controller lifecycle docs |
-| [OpenTelemetry-Go](https://github.com/open-telemetry/opentelemetry-go) | Observability SDK for Go | [#9724](https://github.com/open-telemetry/opentelemetry-go/pull/9724) · [#9725](https://github.com/open-telemetry/opentelemetry-go/pull/9725) — merged |
+| [konflux-ci](https://github.com/konflux-ci/konflux-ci) | Trusted builds / software factory (Tekton, SLSA, Sigstore) | [#9959](https://github.com/konflux-ci/konflux-ci/pull/9959) trusted-ca namespace fix · [#9960](https://github.com/konflux-ci/konflux-ci/pull/9960) duplicate SA/RoleBinding removed · [#10091](https://github.com/konflux-ci/konflux-ci/pull/10091) controller lifecycle docs · [#10510](https://github.com/konflux-ci/konflux-ci/pull/10510) dead test helpers removed |
+| [OpenTelemetry-Go](https://github.com/open-telemetry/opentelemetry-go) | Observability SDK for Go | [#9677](https://github.com/open-telemetry/opentelemetry-go/pull/9677) · [#9724](https://github.com/open-telemetry/opentelemetry-go/pull/9724) · [#9725](https://github.com/open-telemetry/opentelemetry-go/pull/9725) — merged |
 | [Meshery](https://github.com/meshery/meshery) | Cloud native manager | [#22777](https://github.com/meshery/meshery/pull/22777) · [#22893](https://github.com/meshery/meshery/pull/22893) — merged |
-| [Grafana InfluxDB datasource](https://github.com/grafana/grafana-influxdb-datasource) | InfluxDB datasource plugin | [#162](https://github.com/grafana/grafana-influxdb-datasource/pull/162) — merged |
+| [Grafana InfluxDB datasource](https://github.com/grafana/grafana-influxdb-datasource) | InfluxDB datasource plugin | [#162](https://github.com/grafana/grafana-influxdb-datasource/pull/162) non-JSON error reporting · [#179](https://github.com/grafana/grafana-influxdb-datasource/pull/179) legacy $interval in ALIAS BY — merged |
 | [KubeArmor](https://github.com/kubearmor/KubeArmor) | Runtime security (LSM/eBPF, AppArmor) | [PRs](https://github.com/kubearmor/KubeArmor/pulls?q=is%3Apr+author%3AAnkitavasudev) |
 | [gofr](https://github.com/gofr-dev/gofr) | Go microservice framework | [#4701](https://github.com/gofr-dev/gofr/pull/4701) — in review |
 
