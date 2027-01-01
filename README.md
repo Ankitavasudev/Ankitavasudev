@@ -26,14 +26,6 @@ internships.
 
 ---
 
-## Notes
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Ankitavasudev/Ankitavasudev/main/assets/notes-pinned.gif" width="920" alt="Pinned notes: building (quota-guard, container-lint, errtop/podsize), contributing (Meshery, konflux-ci, Grafana, OpenTelemetry), open to (LFX/GSoC 2027, platform-engineering internships), note to self (ship small, make failures visible early)."/>
-</div>
-
----
-
 ## Selected work
 
 Every project below ships tagged releases, a CI matrix, and tests. Each one
@@ -122,6 +114,10 @@ Every line below points at code you can open in this account, not a logo wall.
 | Research Assistant | Moonshot (YC S26) | Remote applied research with an early-stage YC team |
 | Product Apprentice | DoraDAO · GWY Fellowship 2.0 | AI product building sessions with a shipping-first cohort |
 | Scholar | SheFi · Season 17 | Selected SheFi Scholar, 2026 |
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Ankitavasudev/Ankitavasudev/main/assets/notes-pinned.gif" width="920" alt="Pinned notes: building (quota-guard, container-lint, errtop/podsize), contributing (Meshery, konflux-ci, Grafana, OpenTelemetry), open to (LFX/GSoC 2027, platform-engineering internships), note to self (ship small, make failures visible early)."/>
+</div>
 
 ---
 
